@@ -9,9 +9,9 @@ Host starts the game
   
 ### Controls  
 Subject to change as game develops  
-                Accelerate                   Brake/reverse                 Left                 Right  
-Default:        'x'                          'z'                           left arrow           right arrow  
-Twin stick / alternative:     TBD  
-Touch screen:   TBD  
-Menu:           'Left click on button'
+                `Accelerate` `Brake/reverse` `Left` `Right`  
+Default: `x` `z` `left arrow` `right arrow`  
+Twin stick / alternative: `TBD`  
+Touch screen: `TBD`  
+Menu: `Left click on button`
   
