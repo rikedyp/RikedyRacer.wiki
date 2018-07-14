@@ -22,3 +22,11 @@ Consists of:
   See track1.gd for an example.
 
 The barrier and grass nodes are on their respective collision layers and have players for their mask layers
+
+### Creating vehicle types
+See assets/basic_sedan.tscn for an example
+* KinematicBody2D with name vehicle_name and script vechicle_name.gd, file name vehicle_name.gd
+  * CollsiionShape2D with name hit_box
+  * Camera2D with name camera
+  * Label with name label
+  * AnimatedSprite with name animated_sprite
