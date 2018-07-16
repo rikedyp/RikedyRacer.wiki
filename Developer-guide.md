@@ -16,12 +16,21 @@ Consists of:
   * TileMaps using tilesets inside assets/tilesets
   * Node2D with name spawn_points containing Position2D nodes 0 - 5 where vehicles spawn at game start
   * Node2D with name players which is the parent of player nodes 
-  * StaticBody2D with name barrier and child(_ren_) CollisionShape2D with name hit_box(_n_)
-  * Area2D with name grass and child(_ren_) CollisionShape2D with name hit_box(_n_)
+  * StaticBody2D with name barrier 
+    *CollisionShape2D with name hit_box(_n_)
+  * Area2D with name grass
+    *CollisionShape2D with name hit_box(_n_)
+  * CanvasLayer instance of "res://assets/ui/HUD.tscn"
+  * Node2D with name checkpoints 
+    * Area2D with name 0-N
+      * CollisionPolygon2D
 * trackname.gd script in the gd folder (don't forget to add in the node inspector)  
   See track1.gd for an example.
 
-The barrier and grass nodes are on their respective collision layers and have players for their mask layers
+The barrier and grass nodes are on their respective collision layers and have players for their mask layers  
+Checkpoint 0 marks the start / end line, the code should work for 1 checkpoint only, but also for as many as you wish.   
+Tip: Make a ladder with barrier collision shapes and checkpoints as rungs (in order) to make players can only traverse in the correct direction.
+
 
 ### Creating vehicle types
 See assets/basic_sedan.tscn for an example
